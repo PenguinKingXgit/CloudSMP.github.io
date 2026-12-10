@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - CloudMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="topnav">
+    <img src="img/cloudsmplogo.webp" alt="Server Logo" class="logo">
+    <a href="index.html">Home</a>
+    <a href="annoucements.html">Announcements</a>
+    <a href="joindc.html">Discord</a>
+    <a class="active" href="about.html">About</a>
+  </nav>
+
+
+  <main class="container">
+    <div class="discord-card">
+      <h1>About CloudMC</h1>
+      <p class="subtitle">DonutSMP inspired economy survival server powered by custom built plugins.</p>
+
+      <ul class="perks-list">
+        <li> <strong> Economy:</strong> Spawners, Elytras, Netherite.</li>
+        <li> <strong>Custom Plugins:</strong> /home, /afk, /ah.</li>
+        <li> <strong> Survival:</strong>Keep Inventory off, Gear will be lost.</li>
+        <li> <strong> PvP Enabled:</strong> Fight People for gear, add bounties, and cook.</li>
+      </ul>
+
+      <button class="ip-btn" onclick="copyIP(this)" data-ip="cloudsmpsurvival.mcsh.gg">
+        IP: cloudsmpsurvival.mcsh.gg
+      </button>
+    </div>
+  </main>
+
+  <script>
+    function copyIP(button) {
+      const ip = button.getAttribute('data-ip');
+      navigator.clipboard.writeText(ip).then(() => {
+        const originalText = button.innerText;
+        button.innerText = 'Copied!';
+        button.classList.add('copied');
+
+        setTimeout(() => {
+          button.innerText = originalText;
+          button.classList.remove('copied');
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>
